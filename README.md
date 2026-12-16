@@ -58,6 +58,13 @@ Objet : `Repair Chantilly / Senlis  / Lamorlaye / Gouvieux`
 
 ---
 
+## Diagnostic de compatibilité Linux — Microsoft Surface
+
+- [Surface Ubuntu Compatibility Audit](Surface-Ubuntu-Compatibility.md) : diagnostic Live USB non destructif, tests matériels interactifs et rapport local.
+- [Script Bash](surface-ubuntu-compatibility.sh)
+
+---
+
 ## 🤝 Rejoindre ou soutenir le projet
 
 Si vous souhaitez rejoindre l’équipe Repair ou soutenir nos actions :
